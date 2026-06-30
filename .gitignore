@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Images / test data (remove these lines if you DO want them tracked)
+*.png
+*.jpg
+*.jpeg
+test3_A.png
+test3_B.png
